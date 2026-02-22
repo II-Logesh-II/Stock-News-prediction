@@ -1,0 +1,10 @@
+Overnight News -> Open-to-Close Return (Leakage-safe baseline)
+Seed: 42
+Overnight window: (prev day 16:00, today 09:30] America/New_York
+Train years: [np.int32(2021), np.int32(2022), np.int32(2023)]
+Test year: 2024
+
+Ridge (alpha=5.0) Test MAE: 0.122873, IC Corr: 0.3180
+LogReg (C=2.0) Test ACC: 0.6196, AUC: 0.5845
+
+Strategy stats: {'n': 397, 'avg_ret': -0.037162844255704826, 'avg_strat_ret': 0.03891350865332249, 'std_strat_ret': 0.2037127775910095, 'hit_rate_sign': 0.5944584382871536}
